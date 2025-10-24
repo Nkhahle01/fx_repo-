@@ -1,0 +1,46 @@
+/* style.css */
+.root {
+    -fx-font-family: 'Segoe UI', Roboto, Arial;
+    -fx-padding: 14;
+    -fx-background-color: linear-gradient(#f0f4f8, #e6eef7);
+}
+
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0b3954;
+    -fx-padding: 6 0 6 0;
+}
+
+.button {
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6,0.5,0,1);
+}
+
+.button:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-translate-y: -2;
+}
+
+.text-area {
+    -fx-font-family: monospace;
+}
+
+.label {
+    -fx-font-size: 13px;
+}
+
+/* subtle focus style */
+.text-field:focused {
+    -fx-border-color: #0b3954;
+    -fx-border-width: 0 0 2 0;
+}
+
+/* Tooltip style (if you add) */
+.tooltip {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0b3954;
+}

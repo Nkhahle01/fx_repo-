@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.vms.controllers.MainController"
+      spacing="12" alignment="TOP_CENTER" stylesheets="/css/style.css">
+
+    <children>
+        <Label text="Vehicle Management System" styleClass="title" />
+
+        <GridPane hgap="10" vgap="8" maxWidth="700">
+            <padding>
+                <Insets top="8" right="8" bottom="8" left="8"/>
+            </padding>
+
+            <!-- Common fields -->
+            <Label text="Vehicle Type:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+            <ComboBox fx:id="typeCombo" prefWidth="200" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+            <Label text="Brand:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+            <TextField fx:id="brandField" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+            <Label text="Model:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+            <TextField fx:id="modelField" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+            <Label text="Year:" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+            <TextField fx:id="yearField" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+
+            <!-- Car specific -->
+            <Label text="Number of doors:" GridPane.rowIndex="4" GridPane.columnIndex="0" fx:id="doorsLabel" />
+            <TextField fx:id="doorsField" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+
+            <!-- Bus specific -->
+            <Label text="Passenger capacity:" GridPane.rowIndex="5" GridPane.columnIndex="0" fx:id="capacityLabel" />
+            <TextField fx:id="capacityField" GridPane.rowIndex="5" GridPane.columnIndex="1" />
+
+            <!-- Truck specific -->
+            <Label text="Load capacity:" GridPane.rowIndex="6" GridPane.columnIndex="0" fx:id="loadLabel" />
+            <TextField fx:id="loadField" GridPane.rowIndex="6" GridPane.columnIndex="1" />
+
+        </GridPane>
+
+        <HBox spacing="10">
+            <Button fx:id="addBtn" text="Add Vehicle" />
+            <Button fx:id="clearBtn" text="Clear Fields" />
+            <Button fx:id="exportBtn" text="Export to Text" />
+        </HBox>
+
+        <TextArea fx:id="outputArea" prefRowCount="12" prefColumnCount="70" wrapText="true" />
+
+        <Label fx:id="statusLabel" />
+
+    </children>
+
+</VBox>
