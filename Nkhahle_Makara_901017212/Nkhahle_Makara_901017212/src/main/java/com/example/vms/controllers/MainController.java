@@ -42,7 +42,6 @@ public class MainController {
 
     private final ObservableList<String> types = FXCollections.observableArrayList("Car", "Bus", "Truck");
     private final List<Vehicle> vehicles = new ArrayList<>();
-    private Validator Validator;
 
     @FXML
     public void initialize() {

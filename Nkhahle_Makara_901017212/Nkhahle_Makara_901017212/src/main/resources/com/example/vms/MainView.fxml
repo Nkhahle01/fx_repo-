@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:id="rootVBox"
+      fx:controller="com.example.vms.controllers.MainController"
+      spacing="12"
+      alignment="TOP_CENTER"
+      stylesheets="/css/style.css"
+      styleClass="root">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <children>
+        <Label fx:id="titleLabel" text="Vehicle Management System" styleClass="title" />
+
+        <GridPane fx:id="inputGrid" hgap="10" vgap="10" maxWidth="600" styleClass="input-panel">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <Label fx:id="typeLabel" text="Vehicle Type:" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="field-label" />
+            <ComboBox fx:id="typeCombo" prefWidth="250" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+            <Label fx:id="brandLabel" text="Brand:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="field-label" />
+            <TextField fx:id="brandField" promptText="Enter brand name" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+            <Label fx:id="modelLabel" text="Model:" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="field-label" />
+            <TextField fx:id="modelField" promptText="Enter model name" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+            <Label fx:id="yearLabel" text="Year:" GridPane.rowIndex="3" GridPane.columnIndex="0" styleClass="field-label" />
+            <TextField fx:id="yearField" promptText="e.g., 2024" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+
+            <Label fx:id="doorsLabel" text="Number of Doors:" GridPane.rowIndex="4" GridPane.columnIndex="0" styleClass="field-label" visible="false" />
+            <TextField fx:id="doorsField" promptText="e.g., 4" GridPane.rowIndex="4" GridPane.columnIndex="1" visible="false" />
+
+            <Label fx:id="capacityLabel" text="Passenger Capacity:" GridPane.rowIndex="5" GridPane.columnIndex="0" styleClass="field-label" visible="false" />
+            <TextField fx:id="capacityField" promptText="e.g., 50" GridPane.rowIndex="5" GridPane.columnIndex="1" visible="false" />
+
+            <Label fx:id="loadLabel" text="Load Capacity (tons):" GridPane.rowIndex="6" GridPane.columnIndex="0" styleClass="field-label" visible="false" />
+            <TextField fx:id="loadField" promptText="e.g., 15.5" GridPane.rowIndex="6" GridPane.columnIndex="1" visible="false" />
+
+        </GridPane>
+
+        <HBox fx:id="buttonBox" spacing="15" alignment="CENTER">
+            <padding>
+                <Insets top="10" bottom="10"/>
+            </padding>
+            <Button fx:id="addBtn" text="Add Vehicle" styleClass="primary-btn" />
+            <Button fx:id="clearBtn" text="Clear Fields" styleClass="secondary-btn" />
+            <Button fx:id="exportBtn" text="Export to File" styleClass="secondary-btn" />
+        </HBox>
+
+        <Label fx:id="outputTitle" text="Vehicle List:" styleClass="section-title" />
+
+        <TextArea fx:id="outputArea" prefRowCount="12" prefColumnCount="80" wrapText="true" editable="false" styleClass="output-area" />
+
+        <Label fx:id="statusLabel" styleClass="status-label" />
+
+    </children>
+
+</VBox>

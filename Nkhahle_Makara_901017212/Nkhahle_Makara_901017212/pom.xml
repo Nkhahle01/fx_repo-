@@ -60,8 +60,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>bscsm.nkhahle_makara_901017212/bscsm.nkhahle_makara_901017212.HelloApplication
-                            </mainClass>
+                            <mainClass>com.example.vms/com.example.vms.MainApp</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>

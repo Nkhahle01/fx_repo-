@@ -1,8 +1,11 @@
-module bscsm.nkhahle_makara_901017212 {
+module com.example.vms {
     requires javafx.controls;
     requires javafx.fxml;
 
-
-    opens bscsm.nkhahle_makara_901017212 to javafx.fxml;
-    exports bscsm.nkhahle_makara_901017212;
+    opens com.example.vms to javafx.fxml;
+    opens com.example.vms.controllers to javafx.fxml;
+    exports com.example.vms;
+    exports com.example.vms.controllers;
+    exports com.example.vms.Models;
+    exports com.example.vms.Utils;
 }
